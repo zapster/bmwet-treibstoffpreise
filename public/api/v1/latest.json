@@ -4,14 +4,14 @@
     "name": "BMWET",
     "url": "https://www.bmwet.gv.at/Themen/Energie/kosten.html"
   },
-  "retrieved_at": "2026-12-11T18:31:00+01:00",
+  "retrieved_at": "2026-12-18T13:48:43+01:00",
   "current": {
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "prices": {
-      "diesel": 1.991,
-      "eurosuper": 1.649,
-      "super_plus": 1.893,
-      "heating_oil_bulk": 1.611,
+      "diesel": 1.91,
+      "eurosuper": 1.635,
+      "super_plus": 1.878,
+      "heating_oil_bulk": 1.568,
       "heating_oil_station": 1.882
     }
   }
